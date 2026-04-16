@@ -1,0 +1,21 @@
+<h1 style="text-align: center;">Below are the users</h1>
+
+<div id="headings">
+  <h4>Id</h4>
+  <h4>Name</h4>
+  <h4>Age</h4>
+</div>
+
+<!-- ✅ Loading -->
+@if ((Users$ | async)?.length === 0 && !(loading$ | async)) {
+  <p id="loading">Loading...</p>
+}
+
+<!-- ✅ Data -->
+@for (user of (Users$ | async) ?? []; track user.id) {
+  <div id="card">
+    <p>{{ user.id }}</p>
+    <p>{{ user.firstName }}</p>
+    <p>{{ user.age }}</p>
+  </div>
+}

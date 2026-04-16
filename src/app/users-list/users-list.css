@@ -1,0 +1,16 @@
+#card{
+    /* border: 2px solid black; */
+    /* width: 100px; */
+    display: flex;
+    justify-content: space-around;
+}
+
+#headings{
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid black;
+}
+
+#loading{
+    text-align: center;
+}
